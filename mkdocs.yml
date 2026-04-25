@@ -1,0 +1,79 @@
+site_name: "✈️ Viaje Europa — Septiembre 2026"
+site_description: "Itinerario de viaje Jonathan & Alejandra — Francia, Italia y Portugal"
+site_author: "Jonathan & Alejandra"
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: es
+  palette:
+    scheme: default
+    primary: custom
+    accent:  custom
+  font: false                      # Las fuentes se cargan en el CSS personalizado
+  features:
+    - navigation.instant
+    - navigation.top
+    - navigation.sections
+    - toc.integrate
+    - content.code.copy
+    - content.tabs.link
+
+extra_css:
+  - stylesheets/pastel.css
+
+markdown_extensions:
+  # ── Estándar ──────────────────────────────────────────────
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - tables
+  - fenced_code
+  - attr_list
+  - def_list
+  - abbr
+  - footnotes
+  - md_in_html
+
+  # ── PyMdown Extensions ────────────────────────────────────
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+      clickable_checkbox: false
+  - pymdownx.emoji:
+      emoji_index:     !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.details
+  - pymdownx.snippets
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js
+
+plugins:
+  - search:
+      lang: es
+
+extra:
+  social:
+    - icon: fontawesome/solid/plane
+      link: "#"
+      name: "Jonathan & Alejandra — Septiembre 2026"
