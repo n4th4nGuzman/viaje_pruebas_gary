@@ -1,0 +1,2139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Itinerario de viaje Europa — Jonathan &amp; Alejandra, Septiembre 2026">
+  <title>✈️ Viaje Europa — Septiembre 2026</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Lexend:wght@300;400;500;600;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; }
+
+:root {
+  --p-lavender:   #C5B5E0;
+  --p-peach:      #F2BFA8;
+  --p-mint:       #9FD4C0;
+  --p-sky:        #9FCEE8;
+  --p-rose:       #EEB0C2;
+  --p-gold:       #F5D890;
+  --p-sage:       #B8D8A4;
+
+  --p-lavender-d: #5A4888;
+  --p-peach-d:    #884030;
+  --p-mint-d:     #286E58;
+  --p-sky-d:      #286080;
+  --p-rose-d:     #782848;
+  --p-gold-d:     #785500;
+  --p-sage-d:     #385A28;
+
+  --p-bg:         #FFFCF7;
+  --p-white:      #FFFFFF;
+  --p-text:       #352A24;
+  --p-text-soft:  #6B5A52;
+  --p-border:     #E0D4C8;
+  --p-border-s:   #EDE4DC;
+  --p-shadow:     rgba(80,50,30,.09);
+  --p-code-bg:    #F5F0E8;
+
+  --font-body: 'Atkinson Hyperlegible', 'Segoe UI', Arial, sans-serif;
+  --font-head: 'Lexend', 'Segoe UI', Arial, sans-serif;
+  --font-mono: 'Cascadia Code', 'Consolas', monospace;
+}
+
+/* ── Reset y base ─────────────────────────────────────────── */
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--p-bg);
+  color: var(--p-text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.90;
+  letter-spacing: .025em;
+  word-spacing: .07em;
+}
+
+/* ── Header ───────────────────────────────────────────────── */
+header {
+  background: linear-gradient(120deg, var(--p-lavender-d) 0%, #8270B8 40%, #5A4888 100%);
+  color: var(--p-white);
+  padding: 1.4rem 2rem 1rem;
+  font-family: var(--font-head);
+  border-bottom: 4px solid transparent;
+  border-image: linear-gradient(90deg,
+    var(--p-lavender) 0%, var(--p-peach) 20%, var(--p-gold) 40%,
+    var(--p-mint) 60%, var(--p-sky) 80%, var(--p-rose) 100%) 1;
+}
+
+header h1 { margin: 0; font-size: 1.5rem; font-weight: 600; letter-spacing: .03em; }
+header p  { margin: .2rem 0 0; font-size: .9rem; opacity: .85; }
+
+/* ── Layout: TOC + contenido ─────────────────────────────── */
+.page-wrap {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+/* ── TOC lateral ──────────────────────────────────────────── */
+nav.toc-nav {
+  flex: 0 0 240px;
+  position: sticky;
+  top: 1.5rem;
+  max-height: calc(100vh - 3rem);
+  overflow-y: auto;
+  background: #F5F0FF;
+  border-left: 3px solid var(--p-lavender);
+  border-radius: 0 10px 10px 0;
+  padding: .8rem 1rem;
+  font-size: .82rem;
+  line-height: 1.6;
+  box-shadow: 0 2px 10px var(--p-shadow);
+  margin-top: 1.5rem;
+}
+
+nav.toc-nav p          { margin: 0 0 .4rem; font-weight: 700; font-family: var(--font-head); color: var(--p-lavender-d); font-size: .9rem; }
+nav.toc-nav ul         { margin: 0; padding-left: 1em; list-style: none; }
+nav.toc-nav li         { margin: .18rem 0; }
+nav.toc-nav a          { color: var(--p-sky-d); text-decoration: none; border-bottom: 1px solid transparent; }
+nav.toc-nav a:hover    { color: var(--p-lavender-d); border-bottom-color: var(--p-lavender); }
+
+/* ── Contenido principal ──────────────────────────────────── */
+article {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 1.5rem 0 3rem;
+}
+
+/* ── H1 ───────────────────────────────────────────────────── */
+article h1 {
+  font-family: var(--font-head);
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: var(--p-lavender-d);
+  border-bottom: 3px solid var(--p-lavender);
+  padding-bottom: .4rem;
+  line-height: 1.25;
+  letter-spacing: .01em;
+}
+
+/* ── H2 — 6 colores rotativos ────────────────────────────── */
+article h2 {
+  font-family: var(--font-head);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--p-white);
+  background: linear-gradient(90deg, var(--p-lavender-d) 0%, #8270B8 100%);
+  border-left: 5px solid var(--p-lavender);
+  padding: .6rem 1rem .6rem .9rem;
+  margin: 2rem -0.5rem 1rem;
+  border-radius: 0 8px 8px 0;
+  letter-spacing: .02em;
+}
+article h2:nth-of-type(6n+2) { background: linear-gradient(90deg,#7A4035,#B87060); border-left-color:var(--p-peach); }
+article h2:nth-of-type(6n+3) { background: linear-gradient(90deg,var(--p-mint-d),#4A9878); border-left-color:var(--p-mint); }
+article h2:nth-of-type(6n+4) { background: linear-gradient(90deg,var(--p-sky-d),#4A8AAA); border-left-color:var(--p-sky); }
+article h2:nth-of-type(6n+5) { background: linear-gradient(90deg,var(--p-rose-d),#A85878); border-left-color:var(--p-rose); }
+article h2:nth-of-type(6n+6) { background: linear-gradient(90deg,var(--p-sage-d),#587845); border-left-color:var(--p-sage); }
+
+/* ── H3 — 4 colores rotativos ────────────────────────────── */
+article h3 {
+  font-family: var(--font-head);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--p-lavender-d);
+  border-left: 3px solid var(--p-lavender);
+  padding: 2px 0 2px 10px;
+  margin: 1.6rem 0 .5rem;
+}
+article h3:nth-of-type(4n+2) { color:var(--p-peach-d); border-left-color:var(--p-peach); }
+article h3:nth-of-type(4n+3) { color:var(--p-mint-d);  border-left-color:var(--p-mint);  }
+article h3:nth-of-type(4n+4) { color:var(--p-sky-d);   border-left-color:var(--p-sky);   }
+
+/* ── H4 ───────────────────────────────────────────────────── */
+article h4 {
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--p-peach-d);
+  border-bottom: 1.5px dashed var(--p-peach);
+  padding-bottom: 3px;
+  letter-spacing: .03em;
+}
+
+/* ── Párrafos / texto ─────────────────────────────────────── */
+article p   { margin-bottom: .75rem; text-align: left; hyphens: none; }
+article strong { color: var(--p-peach-d); font-weight: 700; }
+article em     { color: var(--p-text-soft); font-style: italic; }
+
+/* ── Links ────────────────────────────────────────────────── */
+article a {
+  color: var(--p-sky-d);
+  text-decoration: none;
+  border-bottom: 1.5px solid var(--p-sky);
+  font-weight: 500;
+  padding-bottom: 1px;
+}
+article a:hover { color: var(--p-lavender-d); border-bottom-color: var(--p-lavender); }
+
+/* ── Listas ───────────────────────────────────────────────── */
+article ul, article ol { padding-left: 1.5em; margin-bottom: .75rem; }
+article li { margin-bottom: .3em; line-height: 1.9; }
+article ul > li::marker { color: var(--p-lavender-d); }
+article ol > li::marker { color: var(--p-sky-d); font-weight: 600; }
+
+/* ── Task list ────────────────────────────────────────────── */
+article ul.task-list        { list-style: none; padding-left: .3em; }
+article li.task-list-item   { list-style: none; margin-left: -1em; }
+article input[type=checkbox]{ accent-color: var(--p-mint-d); width:15px; height:15px; margin-right:8px; vertical-align:middle; }
+
+/* ── Tablas ───────────────────────────────────────────────── */
+article table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: .91rem;
+  margin: .9rem 0 1.4rem;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px var(--p-shadow);
+  border: 1px solid var(--p-border);
+}
+article thead th {
+  background: linear-gradient(90deg, var(--p-lavender-d) 0%, #8270B8 100%);
+  color: var(--p-white);
+  padding: 10px 14px;
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: .85rem;
+  letter-spacing: .04em;
+  text-align: left;
+}
+article tbody td {
+  padding: 9px 14px;
+  border-bottom: 1px solid var(--p-border-s);
+  vertical-align: top;
+  line-height: 1.75;
+}
+article tbody tr:last-child td   { border-bottom: none; }
+article tbody tr:nth-child(even) td { background: #FAF5FF; }
+article tbody tr:nth-child(odd)  td { background: var(--p-white); }
+article tbody tr:hover td        { background: #FFF0FA; }
+
+/* ── Blockquote ───────────────────────────────────────────── */
+article blockquote {
+  border-left: 4px solid var(--p-gold);
+  background: linear-gradient(100deg, #FFFBE8, #FFFFF8);
+  color: var(--p-gold-d);
+  padding: .75rem 1.1rem;
+  margin: 1rem 0;
+  border-radius: 0 10px 10px 0;
+  font-size: .97rem;
+  box-shadow: 0 1px 6px var(--p-shadow);
+}
+article blockquote p:last-child { margin-bottom: 0; }
+
+/* ── HR ───────────────────────────────────────────────────── */
+article hr {
+  border: none;
+  height: 3px;
+  background: linear-gradient(90deg,
+    transparent 0%, var(--p-lavender) 18%, var(--p-peach) 36%,
+    var(--p-gold) 52%, var(--p-mint) 68%, var(--p-sky) 84%, transparent 100%);
+  margin: 2rem 0;
+  opacity: .75;
+  border-radius: 2px;
+}
+
+/* ── Código ───────────────────────────────────────────────── */
+article code {
+  font-family: var(--font-mono);
+  font-size: .87rem;
+  background: var(--p-code-bg);
+  color: var(--p-mint-d);
+  border: 1px solid var(--p-border);
+  border-radius: 5px;
+  padding: 2px 6px;
+}
+article pre {
+  background: #2D2620;
+  color: #EDE4DC;
+  padding: .9rem 1.1rem;
+  border-radius: 10px;
+  overflow-x: auto;
+  border-left: 4px solid var(--p-mint);
+  font-size: .87rem;
+  line-height: 1.55;
+}
+article pre code { background:none; border:none; color:inherit; padding:0; }
+
+/* ── Footer ───────────────────────────────────────────────── */
+footer {
+  background: linear-gradient(120deg, var(--p-lavender-d), #8270B8);
+  color: rgba(255,255,255,.85);
+  text-align: center;
+  padding: 1.2rem;
+  font-size: .82rem;
+  font-family: var(--font-head);
+  border-top: 4px solid transparent;
+  border-image: linear-gradient(90deg,
+    var(--p-lavender) 0%, var(--p-peach) 20%, var(--p-gold) 40%,
+    var(--p-mint) 60%, var(--p-sky) 80%, var(--p-rose) 100%) 1;
+}
+
+/* ── Scrollbar ────────────────────────────────────────────── */
+::-webkit-scrollbar       { width:6px; height:6px; }
+::-webkit-scrollbar-track { background:var(--p-bg); }
+::-webkit-scrollbar-thumb { background:var(--p-lavender); border-radius:3px; }
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .page-wrap    { flex-direction: column; padding: 0 .75rem; }
+  nav.toc-nav   { position:static; flex:none; width:100%; margin-top:.5rem; max-height:none; }
+  article h2    { margin-left: -.75rem; margin-right: -.75rem; }
+  article h1    { font-size: 1.6rem; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>✈️ Viaje Europa — Septiembre 2026</h1>
+  <p>Jonathan &amp; Alejandra · Francia · Italia · Portugal · 21 días</p>
+</header>
+
+<div class="page-wrap">
+  <nav class="toc-nav">
+    <p>📍 Índice</p>
+    <div class="toc">
+<ul>
+<li><a href="#bogota-francia-italia-portugal">Bogotá · Francia · Italia · Portugal</a></li>
+<li><a href="#resumen-del-itinerario">📋 Resumen del Itinerario</a></li>
+<li><a href="#mapa-de-transportes">🗺️ Mapa de Transportes</a></li>
+<li><a href="#vuelo-1-bogota-bog-paris-cdg">Vuelo 1 — Bogotá (BOG) → París (CDG)</a><ul>
+<li><a href="#checklist-de-llegada-al-aeropuerto-bog">⏰ Checklist de llegada al aeropuerto — BOG</a></li>
+</ul>
+</li>
+<li><a href="#tren-1-paris-gare-de-lyon-florencia-smn">Tren 1 — París (Gare de Lyon) → Florencia (SMN)</a><ul>
+<li><a href="#checklist-llegada-a-gare-de-lyon">⏰ Checklist llegada a Gare de Lyon</a></li>
+</ul>
+</li>
+<li><a href="#tren-2-florencia-smn-roma-termini">Tren 2 — Florencia (SMN) → Roma (Termini)</a><ul>
+<li><a href="#checklist-llegada-a-florencia-smn">⏰ Checklist llegada a Florencia SMN</a></li>
+</ul>
+</li>
+<li><a href="#vuelo-2-roma-fco-lisboa-lis">Vuelo 2 — Roma (FCO) → Lisboa (LIS)</a><ul>
+<li><a href="#checklist-llegada-a-fiumicino-fco">⏰ Checklist llegada a Fiumicino (FCO)</a></li>
+</ul>
+</li>
+<li><a href="#tren-3-lisboa-oriente-oporto-campanha">Tren 3 — Lisboa (Oriente) → Oporto (Campanhã)</a><ul>
+<li><a href="#checklist-llegada-a-lisboa-oriente">⏰ Checklist llegada a Lisboa Oriente</a></li>
+</ul>
+</li>
+<li><a href="#vuelo-3-oporto-opo-bogota-bog-regreso">Vuelo 3 — Oporto (OPO) → Bogotá (BOG) — Regreso</a><ul>
+<li><a href="#checklist-llegada-al-aeropuerto-opo">⏰ Checklist llegada al aeropuerto OPO</a></li>
+</ul>
+</li>
+<li><a href="#dia-1-domingo-6-sep-llegada-a-paris">Día 1 — Domingo 6 sep: Llegada a París</a></li>
+<li><a href="#dia-2-lunes-7-sep-clasicos-del-rive-gauche">Día 2 — Lunes 7 sep: Clásicos del Rive Gauche</a><ul>
+<li><a href="#comida-para-probar-en-paris">🍽️ Comida para probar en París</a></li>
+</ul>
+</li>
+<li><a href="#dia-3-martes-8-sep-louvre-y-rive-droite">Día 3 — Martes 8 sep: Louvre y Rive Droite</a></li>
+<li><a href="#dia-4-miercoles-9-sep-montmartre-y-barrio-latino">Día 4 — Miércoles 9 sep: Montmartre y Barrio Latino</a></li>
+<li><a href="#dia-5-jueves-10-sep-versalles-excursion-de-dia-completo">Día 5 — Jueves 10 sep: Versalles (excursión de día completo)</a></li>
+<li><a href="#dia-6-viernes-11-sep-dia-libre-compras-luxemburgo">Día 6 — Viernes 11 sep: Día libre / Compras / Luxemburgo</a></li>
+<li><a href="#dia-7-sabado-12-sep-manana-libre-viaje-a-florencia">Día 7 — Sábado 12 sep: Mañana libre → Viaje a Florencia</a></li>
+<li><a href="#dia-8-domingo-13-sep-corazon-del-renacimiento">Día 8 — Domingo 13 sep: Corazón del Renacimiento</a><ul>
+<li><a href="#comida-para-probar-en-florencia">🍽️ Comida para probar en Florencia</a></li>
+</ul>
+</li>
+<li><a href="#dia-9-lunes-14-sep-palazzi-y-jardines">Día 9 — Lunes 14 sep: Palazzi y Jardines</a></li>
+<li><a href="#dia-10-martes-15-sep-excursion-cinque-terre-o-siena">Día 10 — Martes 15 sep: Excursión — Cinque Terre o Siena</a></li>
+<li><a href="#dia-11-miercoles-16-sep-manana-libre-viaje-a-roma">Día 11 — Miércoles 16 sep: Mañana libre → Viaje a Roma</a></li>
+<li><a href="#dia-12-miercoles-16-sep-tarde-primera-tarde-en-roma">Día 12 — Miércoles 16 sep (tarde): Primera tarde en Roma</a></li>
+<li><a href="#dia-13-jueves-17-sep-el-vaticano-y-castel-santangelo">Día 13 — Jueves 17 sep: El Vaticano y Castel Sant'Angelo</a><ul>
+<li><a href="#comida-para-probar-en-roma">🍽️ Comida para probar en Roma</a></li>
+</ul>
+</li>
+<li><a href="#dia-14-viernes-18-sep-el-coliseo-y-el-foro-romano">Día 14 — Viernes 18 sep: El Coliseo y el Foro Romano</a></li>
+<li><a href="#dia-15-sabado-19-sep-museos-y-barrios-romanos">Día 15 — Sábado 19 sep: Museos y barrios romanos</a></li>
+<li><a href="#dia-16-domingo-20-sep-manana-en-roma-vuelo-a-lisboa">Día 16 — Domingo 20 sep: Mañana en Roma → Vuelo a Lisboa</a></li>
+<li><a href="#dia-17-lunes-21-sep-alfama-y-el-fado">Día 17 — Lunes 21 sep: Alfama y el Fado</a><ul>
+<li><a href="#comida-para-probar-en-lisboa">🍽️ Comida para probar en Lisboa</a></li>
+</ul>
+</li>
+<li><a href="#dia-18-martes-22-sep-belem-y-sintra">Día 18 — Martes 22 sep: Belém y Sintra</a></li>
+<li><a href="#dia-19-miercoles-23-sep-manana-libre-viaje-a-oporto">Día 19 — Miércoles 23 sep: Mañana libre → Viaje a Oporto</a></li>
+<li><a href="#dia-20-miercoles-23-sep-tarde-primera-tarde-en-oporto">Día 20 — Miércoles 23 sep (tarde): Primera tarde en Oporto</a></li>
+<li><a href="#dia-21-jueves-24-sep-oporto-completo">Día 21 — Jueves 24 sep: Oporto completo</a><ul>
+<li><a href="#comida-adicional-para-probar-en-oporto">🍽️ Comida adicional para probar en Oporto</a></li>
+</ul>
+</li>
+<li><a href="#dia-22-viernes-25-sep-manana-regreso-a-bogota">Día 22 — Viernes 25 sep: Mañana → Regreso a Bogotá</a></li>
+<li><a href="#documentacion">Documentación</a></li>
+<li><a href="#dinero">Dinero</a></li>
+<li><a href="#comunicacion">Comunicación</a></li>
+<li><a href="#clima-en-septiembre">Clima en septiembre</a></li>
+<li><a href="#ropa-sugerida">Ropa sugerida</a></li>
+<li><a href="#reservas-prioritarias-hacerlas-con-anticipacion">Reservas prioritarias (hacerlas con anticipación)</a></li>
+<li><a href="#3-meses-antes-junio-2026">3 meses antes (junio 2026)</a></li>
+<li><a href="#2-meses-antes-julio-2026">2 meses antes (julio 2026)</a></li>
+<li><a href="#1-mes-antes-agosto-2026">1 mes antes (agosto 2026)</a></li>
+<li><a href="#1-semana-antes">1 semana antes</a></li>
+</ul>
+</div>
+
+  </nav>
+  <article>
+    <h1 id="viaje-europa-septiembre-2026">✈️ Viaje Europa — Septiembre 2026</h1>
+<h3 id="bogota-francia-italia-portugal">Bogotá · Francia · Italia · Portugal</h3>
+<p><strong>Jonathan &amp; Alejandra — 21 días | 5 sep → 25 sep 2026</strong></p>
+<hr />
+<h2 id="resumen-del-itinerario">📋 Resumen del Itinerario</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Segmento</th>
+<th>Fechas</th>
+<th>Noches</th>
+<th>Base</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Bogotá → París (vuelo)</td>
+<td>5 – 6 sep</td>
+<td>1 (avión)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Francia — París</strong></td>
+<td>6 – 12 sep</td>
+<td>6</td>
+<td>París</td>
+</tr>
+<tr>
+<td>3</td>
+<td>París → Florencia (tren/avión)</td>
+<td>12 sep</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Italia — Florencia</strong></td>
+<td>12 – 16 sep</td>
+<td>4</td>
+<td>Florencia</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Florencia → Roma (tren)</td>
+<td>16 sep</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Italia — Roma</strong></td>
+<td>16 – 20 sep</td>
+<td>4</td>
+<td>Roma</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Roma → Lisboa (vuelo)</td>
+<td>20 sep</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Portugal — Lisboa</strong></td>
+<td>20 – 23 sep</td>
+<td>3</td>
+<td>Lisboa</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Lisboa → Oporto (tren)</td>
+<td>23 sep</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Portugal — Oporto</strong></td>
+<td>23 – 25 sep</td>
+<td>2</td>
+<td>Oporto</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Oporto → Lisboa → Bogotá (vuelo)</td>
+<td>25 sep</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="mapa-de-transportes">🗺️ Mapa de Transportes</h2>
+<div class="highlight"><pre><span></span><code>BOG ──[vuelo 13h]──► CDG (París)
+                         │
+                    6 días París
+                         │
+               [Tren TGV 3h30]
+                         ▼
+                    Florencia (SMN)
+                         │
+                    4 días Florencia
+                         │
+              [Tren Frecciarossa 1h35]
+                         ▼
+                       Roma (TIB)
+                         │
+                    4 días Roma
+                         │
+               [Vuelo directo 2h30]
+                         ▼
+                   Lisboa (LIS)
+                         │
+                    3 días Lisboa
+                         │
+            [Tren Alfa Pendular 2h55]
+                         ▼
+                      Oporto (POC)
+                         │
+                    2 días Oporto
+                         │
+           [Tren 2h55 + vuelo 13h]
+                         ▼
+                    BOG (Bogotá)
+</code></pre></div>
+<hr />
+<hr />
+<h1 id="seccion-i-vuelos-y-transportes">🛫 SECCIÓN I — VUELOS Y TRANSPORTES</h1>
+<hr />
+<h2 id="vuelo-1-bogota-bog-paris-cdg">Vuelo 1 — Bogotá (BOG) → París (CDG)</h2>
+<p><strong>Fecha:</strong> Sábado 5 de septiembre de 2026</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Detalle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Aerolínea sugerida</strong></td>
+<td>Avianca + Air France (vía Madrid) / Iberia (vía MAD)</td>
+</tr>
+<tr>
+<td><strong>Ruta recomendada</strong></td>
+<td>BOG → MAD → CDG</td>
+</tr>
+<tr>
+<td><strong>Salida BOG</strong></td>
+<td>23:55 (Terminal Internacional El Dorado)</td>
+</tr>
+<tr>
+<td><strong>Llegada MAD</strong></td>
+<td>16:40 del 6 sep (escala ~2h)</td>
+</tr>
+<tr>
+<td><strong>Salida MAD</strong></td>
+<td>18:55</td>
+</tr>
+<tr>
+<td><strong>Llegada CDG</strong></td>
+<td>21:10 (Terminal 2E)</td>
+</tr>
+<tr>
+<td><strong>Duración total</strong></td>
+<td>~15h 15min</td>
+</tr>
+<tr>
+<td><strong>Clase sugerida</strong></td>
+<td>Económica (reservar con 6 meses de anticipación)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="checklist-de-llegada-al-aeropuerto-bog">⏰ Checklist de llegada al aeropuerto — BOG</h3>
+<p>📍 <a href="https://maps.app.goo.gl/9W8vEVYhuvXLDWoQ8">Aeropuerto Internacional El Dorado — ver en Google Maps</a></p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> <strong>20:45</strong> — Salir del <strong>barrio Kennedy</strong> hacia El Dorado</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> <strong>21:30</strong> — Llegar al aeropuerto <em>(ver tiempos de desplazamiento abajo)</em></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> <strong>21:40</strong> — Check-in en mostradores de la Terminal Internacional (cierra 60 min antes del vuelo)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>22:00</strong> — Facturación de equipaje</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>22:20</strong> — Migración internacional (fila puede tardar 20–40 min en horas pico)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>22:40</strong> — Control de seguridad</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>22:55</strong> — En la sala de espera / puerta de embarque</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>23:30</strong> — Inicio de abordaje</li>
+</ul>
+<h4 id="desde-kennedy-hasta-el-dorado">🚗 Desde Kennedy hasta El Dorado</h4>
+<table>
+<thead>
+<tr>
+<th>Medio</th>
+<th>Tiempo estimado</th>
+<th>Costo aprox.</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Taxi / InDriver / Uber</strong></td>
+<td>20 – 35 min</td>
+<td>$25,000 – $40,000 COP</td>
+<td>La opción más cómoda con maletas. A medianoche el tráfico es bajo, pero la Av. El Dorado puede tener congestión.</td>
+</tr>
+<tr>
+<td><strong>TransMilenio</strong></td>
+<td>35 – 50 min</td>
+<td>$3,100 COP</td>
+<td>Troncal Américas → Estación El Dorado. No recomendado con equipaje pesado a esa hora.</td>
+</tr>
+<tr>
+<td><strong>Remis / servicio contratado</strong></td>
+<td>25 – 40 min</td>
+<td>$50,000 – $80,000 COP</td>
+<td>Más seguro si se contrata con anticipación.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>⚠️ <strong>El vuelo sale a las 23:55 — el sábado 5 de septiembre es fin de semana.</strong> Kennedy queda a ~10–15 km del aeropuerto. Salir a las <strong>20:45 como máximo</strong> para tener margen ante cualquier imprevisto de tráfico o demora en migraciones.</p>
+<p>💡 <strong>Consejos extra:</strong>
+- Llevar el pasaporte y la documentación de la visa Schengen a mano, no en la maleta facturada.
+- La Terminal Internacional de El Dorado tiene el check-in en el <strong>nivel 3</strong>; el acceso desde el parqueadero es por el nivel 2.
+- En horario nocturno los taxis en la zona son seguros, pero preferir apps (Uber, InDriver, Cabify) por seguridad.
+- Si van a facturar equipaje sobredimensionado (maletas grandes), ir al mostrador 30 min antes del cierre oficial.</p>
+</blockquote>
+<hr />
+<h2 id="tren-1-paris-gare-de-lyon-florencia-smn">Tren 1 — París (Gare de Lyon) → Florencia (SMN)</h2>
+<p><strong>Fecha:</strong> Sábado 12 de septiembre de 2026</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Detalle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tren</strong></td>
+<td>TGV Inouï / Frecciarossa (operado en conjunto SNCF–Trenitalia)</td>
+</tr>
+<tr>
+<td><strong>Salida</strong></td>
+<td>09:21 — París Gare de Lyon</td>
+</tr>
+<tr>
+<td><strong>Llegada</strong></td>
+<td>14:54 — Florencia Santa Maria Novella (SMN)</td>
+</tr>
+<tr>
+<td><strong>Duración</strong></td>
+<td>5h 33min (sin trasbordo)</td>
+</tr>
+<tr>
+<td><strong>Precio estimado</strong></td>
+<td>€59 – €120 por persona (reservar con anticipación)</td>
+</tr>
+<tr>
+<td><strong>Clase</strong></td>
+<td>2ª clase (Standard) es cómoda</td>
+</tr>
+</tbody>
+</table>
+<h3 id="checklist-llegada-a-gare-de-lyon">⏰ Checklist llegada a Gare de Lyon</h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>08:30</strong> — Llegar a Gare de Lyon (50 min antes)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>08:35</strong> — Validar/recoger tickets en máquina o app SNCF Connect</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>08:45</strong> — Confirmar andén en tableros de salidas</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>09:00</strong> — Embarque (los trenes abren puertas ~20 min antes)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>09:21</strong> — Salida</li>
+</ul>
+<blockquote>
+<p>💡 <strong>App recomendada:</strong> SNCF Connect (Francia) o Trainline para comprar y gestionar billetes.</p>
+</blockquote>
+<hr />
+<h2 id="tren-2-florencia-smn-roma-termini">Tren 2 — Florencia (SMN) → Roma (Termini)</h2>
+<p><strong>Fecha:</strong> Martes 16 de septiembre de 2026</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Detalle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tren</strong></td>
+<td>Frecciarossa (Trenitalia)</td>
+</tr>
+<tr>
+<td><strong>Salida</strong></td>
+<td>10:05 — Florencia SMN</td>
+</tr>
+<tr>
+<td><strong>Llegada</strong></td>
+<td>11:42 — Roma Termini</td>
+</tr>
+<tr>
+<td><strong>Duración</strong></td>
+<td>1h 37min</td>
+</tr>
+<tr>
+<td><strong>Precio estimado</strong></td>
+<td>€19 – €45 (clase Standard / Business)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="checklist-llegada-a-florencia-smn">⏰ Checklist llegada a Florencia SMN</h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>09:20</strong> — Llegar a la estación (45 min antes)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>09:25</strong> — Validar tickets (las máquinas amarillas en los andenes)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>09:40</strong> — Buscar andén en tableros de salidas</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>09:50</strong> — Embarque</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>Importante:</strong> En Italia es <strong>obligatorio validar el tique</strong> antes de subir al tren. La multa por no validar es de €50+.</p>
+</blockquote>
+<hr />
+<h2 id="vuelo-2-roma-fco-lisboa-lis">Vuelo 2 — Roma (FCO) → Lisboa (LIS)</h2>
+<p><strong>Fecha:</strong> Domingo 20 de septiembre de 2026</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Detalle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Aerolínea sugerida</strong></td>
+<td>TAP Air Portugal / Ryanair / Vueling</td>
+</tr>
+<tr>
+<td><strong>Salida FCO</strong></td>
+<td>11:15 — Aeropuerto Leonardo da Vinci (Fiumicino, Terminal 1)</td>
+</tr>
+<tr>
+<td><strong>Llegada LIS</strong></td>
+<td>13:50 — Aeropuerto Humberto Delgado</td>
+</tr>
+<tr>
+<td><strong>Duración</strong></td>
+<td>2h 35min</td>
+</tr>
+<tr>
+<td><strong>Precio estimado</strong></td>
+<td>€60 – €150</td>
+</tr>
+</tbody>
+</table>
+<h3 id="checklist-llegada-a-fiumicino-fco">⏰ Checklist llegada a Fiumicino (FCO)</h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>08:30</strong> — Salir del alojamiento en Roma</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>08:45</strong> — Tomar el tren Leonardo Express desde Roma Termini (salida cada 30 min, ~32 min de trayecto, €14)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>09:17</strong> — Llegar a FCO</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>09:20</strong> — Check-in y seguridad</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>10:30</strong> — En puerta de embarque</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>11:15</strong> — Salida</li>
+</ul>
+<hr />
+<h2 id="tren-3-lisboa-oriente-oporto-campanha">Tren 3 — Lisboa (Oriente) → Oporto (Campanhã)</h2>
+<p><strong>Fecha:</strong> Miércoles 23 de septiembre de 2026</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Detalle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tren</strong></td>
+<td>Alfa Pendular (CP — Comboios de Portugal)</td>
+</tr>
+<tr>
+<td><strong>Salida</strong></td>
+<td>09:05 — Lisboa Oriente</td>
+</tr>
+<tr>
+<td><strong>Llegada</strong></td>
+<td>11:57 — Oporto Campanhã</td>
+</tr>
+<tr>
+<td><strong>Duración</strong></td>
+<td>2h 52min</td>
+</tr>
+<tr>
+<td><strong>Precio estimado</strong></td>
+<td>€25 – €35 (reservar en cp.pt)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="checklist-llegada-a-lisboa-oriente">⏰ Checklist llegada a Lisboa Oriente</h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>08:20</strong> — Llegar a la estación de Oriente (45 min antes)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>08:25</strong> — Recoger/validar billete en máquina</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>08:45</strong> — Confirmar andén</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>09:00</strong> — Embarque</li>
+</ul>
+<hr />
+<h2 id="vuelo-3-oporto-opo-bogota-bog-regreso">Vuelo 3 — Oporto (OPO) → Bogotá (BOG) — Regreso</h2>
+<p><strong>Fecha:</strong> Viernes 25 de septiembre de 2026</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Detalle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ruta</strong></td>
+<td>OPO → LIS → BOG o OPO → MAD → BOG</td>
+</tr>
+<tr>
+<td><strong>Aerolínea sugerida</strong></td>
+<td>TAP Air Portugal + Avianca / Iberia</td>
+</tr>
+<tr>
+<td><strong>Salida OPO</strong></td>
+<td>07:50 — Aeropuerto Francisco Sá Carneiro</td>
+</tr>
+<tr>
+<td><strong>Llegada LIS / MAD</strong></td>
+<td>09:10 (escala ~2h30)</td>
+</tr>
+<tr>
+<td><strong>Salida LIS / MAD</strong></td>
+<td>11:40</td>
+</tr>
+<tr>
+<td><strong>Llegada BOG</strong></td>
+<td>17:30 (hora Colombia)</td>
+</tr>
+<tr>
+<td><strong>Duración total</strong></td>
+<td>~12 – 14h</td>
+</tr>
+</tbody>
+</table>
+<h3 id="checklist-llegada-al-aeropuerto-opo">⏰ Checklist llegada al aeropuerto OPO</h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>05:45</strong> — Salir del alojamiento en Oporto</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>06:00</strong> — Llegar a OPO (airport bus o taxi, ~20 min desde el centro)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>06:05</strong> — Check-in y facturación de equipaje</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>06:40</strong> — Seguridad y migración</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>07:10</strong> — En puerta de embarque</li>
+</ul>
+<hr />
+<hr />
+<h1 id="seccion-ii-francia-paris">🇫🇷 SECCIÓN II — FRANCIA: PARÍS</h1>
+<p><strong>6 – 12 de septiembre de 2026 | 6 días</strong></p>
+<hr />
+<h2 id="dia-1-domingo-6-sep-llegada-a-paris">Día 1 — Domingo 6 sep: Llegada a París</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>21:10</td>
+<td>Aterrizaje en CDG Terminal 2E</td>
+</tr>
+<tr>
+<td>21:30</td>
+<td>Migración y recogida de equipaje</td>
+</tr>
+<tr>
+<td>22:10</td>
+<td>Tomar <strong>RER B</strong> desde CDG → Gare du Nord (35 min, €11.80 por persona)</td>
+</tr>
+<tr>
+<td>22:50</td>
+<td>Check-in en el hotel / Airbnb</td>
+</tr>
+<tr>
+<td>23:30</td>
+<td>Cena ligera cerca del alojamiento o supermercado</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 Comprar <strong>Navigo Semaine</strong> (pase semanal metro/bus/RER, ~€30) el lunes por la mañana en cualquier estación.</p>
+</blockquote>
+<hr />
+<h2 id="dia-2-lunes-7-sep-clasicos-del-rive-gauche">Día 2 — Lunes 7 sep: Clásicos del Rive Gauche</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>08:00</td>
+<td>Desayuno: croissant y café en brasserie local</td>
+</tr>
+<tr>
+<td>09:00</td>
+<td><strong>Torre Eiffel</strong> 🗼 — Reservar turno online con anticipación. Subir al 2º piso a pie (escaleras) y tomar el ascensor al piso cima. Duración: ~2h</td>
+</tr>
+<tr>
+<td>11:30</td>
+<td>Paseo por el <strong>Champ de Mars</strong></td>
+</tr>
+<tr>
+<td>13:00</td>
+<td>Almuerzo en el barrio de <strong>Saint-Germain-des-Prés</strong></td>
+</tr>
+<tr>
+<td>14:30</td>
+<td><strong>Musée d'Orsay</strong> 🎨 — Arte impresionista (Monet, Renoir, Van Gogh). Reservar online. Duración: 2 – 3h</td>
+</tr>
+<tr>
+<td>17:30</td>
+<td>Paseo por los muelles del <strong>Sena</strong> (Bouquinistas)</td>
+</tr>
+<tr>
+<td>19:00</td>
+<td><strong>Catedral de Notre-Dame</strong> — exterior + Île de la Cité</td>
+</tr>
+<tr>
+<td>20:30</td>
+<td>Cena en <strong>Le Marais</strong> (barrio histórico)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="comida-para-probar-en-paris">🍽️ Comida para probar en París</h3>
+<ul>
+<li><strong>Croissant au beurre</strong> (panadería artesanal, evitar las de supermercado)</li>
+<li><strong>Croque-monsieur</strong> / Croque-madame</li>
+<li><strong>Soupe à l'oignon</strong> (sopa de cebolla gratinada)</li>
+<li><strong>Steak tartare</strong> con papas fritas</li>
+<li><strong>Macarons</strong> (Pierre Hermé o Ladurée)</li>
+<li><strong>Crêpes</strong> (Bretaña) — dulces y saladas (galette de sarrasin)</li>
+<li><strong>Baguette tradition</strong> con queso Comté o Brie</li>
+<li><strong>Escargots de Bourgogne</strong> (caracoles al ajo y mantequilla)</li>
+<li><strong>Tarte Tatin</strong> (tarta de manzana invertida)</li>
+<li><strong>Vin chaud</strong> (vino caliente, aunque septiembre puede ser cálido)</li>
+</ul>
+<hr />
+<h2 id="dia-3-martes-8-sep-louvre-y-rive-droite">Día 3 — Martes 8 sep: Louvre y Rive Droite</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>08:30</td>
+<td>Desayuno</td>
+</tr>
+<tr>
+<td>09:00</td>
+<td><strong>Musée du Louvre</strong> 🏛️ — Reservar primera entrada del día (9h). La Mona Lisa, Venus de Milo, Winged Victory. Mínimo 3h, puede ser un día completo</td>
+</tr>
+<tr>
+<td>13:00</td>
+<td>Almuerzo en la <strong>Rue de Rivoli</strong> o Café Marly (junto al Louvre)</td>
+</tr>
+<tr>
+<td>14:30</td>
+<td><strong>Jardines de las Tullerías</strong> — paseo</td>
+</tr>
+<tr>
+<td>15:30</td>
+<td><strong>Place de la Concorde</strong> y <strong>Champs-Élysées</strong> 🚶</td>
+</tr>
+<tr>
+<td>17:00</td>
+<td><strong>Arc de Triomphe</strong> — subir a la terraza (vistas panorámicas, €13)</td>
+</tr>
+<tr>
+<td>19:00</td>
+<td>Aperitivo / Apéro en terraza de café</td>
+</tr>
+<tr>
+<td>20:30</td>
+<td>Cena en Montmartre o Bastille</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dia-4-miercoles-9-sep-montmartre-y-barrio-latino">Día 4 — Miércoles 9 sep: Montmartre y Barrio Latino</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>09:00</td>
+<td>Desayuno en <strong>Montmartre</strong></td>
+</tr>
+<tr>
+<td>09:30</td>
+<td><strong>Basílica del Sacré-Cœur</strong> — subir a la cúpula, vistas de París</td>
+</tr>
+<tr>
+<td>10:30</td>
+<td>Pasear por la <strong>Place du Tertre</strong> (artistas callejeros)</td>
+</tr>
+<tr>
+<td>11:30</td>
+<td>Explorar las calles de Montmartre — Rue Lepic, el viñedo</td>
+</tr>
+<tr>
+<td>13:00</td>
+<td>Almuerzo en brasserie local</td>
+</tr>
+<tr>
+<td>15:00</td>
+<td><strong>Le Marais</strong> — Museo Picasso, galerías, tiendas vintage</td>
+</tr>
+<tr>
+<td>17:00</td>
+<td><strong>Centre Pompidou</strong> — Arte moderno y contemporáneo (exterior gratis, vistas desde la plaza)</td>
+</tr>
+<tr>
+<td>19:30</td>
+<td>Paseo nocturno por el <strong>Sena</strong> — los puentes iluminados</td>
+</tr>
+<tr>
+<td>21:00</td>
+<td>Cena en brasserie tradicional</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dia-5-jueves-10-sep-versalles-excursion-de-dia-completo">Día 5 — Jueves 10 sep: Versalles (excursión de día completo)</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>08:00</td>
+<td>Desayuno temprano</td>
+</tr>
+<tr>
+<td>08:30</td>
+<td>Tomar <strong>RER C</strong> desde París (Gare d'Austerlitz o Saint-Michel) → Versailles Château Rive Gauche (45 min, €7.10)</td>
+</tr>
+<tr>
+<td>09:15</td>
+<td>Llegar a Versalles</td>
+</tr>
+<tr>
+<td>09:30</td>
+<td><strong>Palacio de Versalles</strong> 🏰 — Reservar entrada online. Los Aposentos del Rey, la Galería de los Espejos. Duración: 2.5h</td>
+</tr>
+<tr>
+<td>12:00</td>
+<td><strong>Jardines de Versalles</strong> — Los Grandes Parterres, los Grandes Canales. En septiembre hay Grandes Eaux Musicales (sábados y domingos, verificar fechas)</td>
+</tr>
+<tr>
+<td>13:30</td>
+<td>Almuerzo en el recinto o en el pueblo de Versalles</td>
+</tr>
+<tr>
+<td>15:00</td>
+<td><strong>Gran Trianón</strong> y <strong>Petit Trianón</strong> + Aldea de la Reina</td>
+</tr>
+<tr>
+<td>17:30</td>
+<td>Regreso a París en RER C</td>
+</tr>
+<tr>
+<td>20:00</td>
+<td>Cena tranquila cerca del hotel</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dia-6-viernes-11-sep-dia-libre-compras-luxemburgo">Día 6 — Viernes 11 sep: Día libre / Compras / Luxemburgo</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>09:00</td>
+<td>Desayuno y paseo matutino</td>
+</tr>
+<tr>
+<td>10:00</td>
+<td><strong>Jardines de Luxemburgo</strong> — uno de los parques más bellos de París</td>
+</tr>
+<tr>
+<td>11:00</td>
+<td><strong>Boulevard Saint-Michel</strong> y librerías del barrio</td>
+</tr>
+<tr>
+<td>12:30</td>
+<td>Almuerzo en brasserie o mercado cubierto</td>
+</tr>
+<tr>
+<td>14:00</td>
+<td><strong>Sainte-Chapelle</strong> — vitrales góticos del siglo XIII (reservar online)</td>
+</tr>
+<tr>
+<td>15:30</td>
+<td>Compras y paseo por <strong>Le Bon Marché</strong> o Saint-Germain</td>
+</tr>
+<tr>
+<td>18:00</td>
+<td><strong>Galeries Lafayette</strong> — terraza con vista panorámica gratuita</td>
+</tr>
+<tr>
+<td>20:00</td>
+<td><strong>Cena de despedida en París</strong> — restaurante gastronómico (bistrot con estrella Michelin si el presupuesto lo permite)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dia-7-sabado-12-sep-manana-libre-viaje-a-florencia">Día 7 — Sábado 12 sep: Mañana libre → Viaje a Florencia</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>Desayuno</td>
+</tr>
+<tr>
+<td>07:30</td>
+<td>Check-out del hotel y dejar maletas en consigna de la estación</td>
+</tr>
+<tr>
+<td>08:00</td>
+<td>Últimos paseos por el barrio / compras de souvenirs</td>
+</tr>
+<tr>
+<td>08:30</td>
+<td><strong>Llegar a Gare de Lyon</strong> (ver Tren 1 en sección de Transportes)</td>
+</tr>
+<tr>
+<td>09:21</td>
+<td>🚄 <strong>Salida del TGV hacia Florencia</strong></td>
+</tr>
+<tr>
+<td>14:54</td>
+<td>Llegada a Florencia SMN</td>
+</tr>
+<tr>
+<td>15:30</td>
+<td>Check-in en el alojamiento en Florencia</td>
+</tr>
+<tr>
+<td>16:30</td>
+<td>Primer paseo por el centro histórico</td>
+</tr>
+<tr>
+<td>20:00</td>
+<td>Cena en trattoria local</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<hr />
+<h1 id="seccion-iii-italia-florencia">🇮🇹 SECCIÓN III — ITALIA: FLORENCIA</h1>
+<p><strong>12 – 16 de septiembre de 2026 | 4 días</strong></p>
+<hr />
+<h2 id="dia-8-domingo-13-sep-corazon-del-renacimiento">Día 8 — Domingo 13 sep: Corazón del Renacimiento</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>08:00</td>
+<td>Desayuno italiano: cappuccino + cornetto en bar</td>
+</tr>
+<tr>
+<td>09:00</td>
+<td><strong>Catedral de Santa Maria del Fiore</strong> (Il Duomo) 🔴 — Reservar subida a la cúpula de Brunelleschi con anticipación. Vista inigualable. Duración: 2h</td>
+</tr>
+<tr>
+<td>11:00</td>
+<td><strong>Baptisterio de San Giovanni</strong> — Las Puertas del Paraíso de Ghiberti</td>
+</tr>
+<tr>
+<td>12:00</td>
+<td><strong>Museo dell'Opera del Duomo</strong></td>
+</tr>
+<tr>
+<td>13:30</td>
+<td>Almuerzo en osteria cerca del Duomo</td>
+</tr>
+<tr>
+<td>15:00</td>
+<td><strong>Galería de los Uffizi</strong> 🎨 — Botticelli (El Nacimiento de Venus, La Primavera), Leonardo, Caravaggio. <strong>Reservar con 2-3 semanas de anticipación.</strong> Duración: 3h</td>
+</tr>
+<tr>
+<td>18:30</td>
+<td><strong>Ponte Vecchio</strong> al atardecer — joyerías históricas sobre el Arno</td>
+</tr>
+<tr>
+<td>20:00</td>
+<td>Paseo por <strong>Oltrarno</strong> (barrio artesanal al otro lado del Arno)</td>
+</tr>
+<tr>
+<td>21:00</td>
+<td>Cena en Oltrarno</td>
+</tr>
+</tbody>
+</table>
+<h3 id="comida-para-probar-en-florencia">🍽️ Comida para probar en Florencia</h3>
+<ul>
+<li><strong>Bistecca alla Fiorentina</strong> (T-bone a la florentina, mínimo 1kg, para 2)</li>
+<li><strong>Lampredotto</strong> (sándwich de callos, comida callejera típica florentina)</li>
+<li><strong>Ribollita</strong> (sopa toscana de verduras y pan)</li>
+<li><strong>Pappardelle al cinghiale</strong> (pappardelle con ragú de jabalí)</li>
+<li><strong>Gelato artesanal</strong> — buscar gelatería con gelato sin colorantes (aspecto mate)</li>
+<li><strong>Schiacciata</strong> (focaccia toscana, sencilla o con uva en septiembre)</li>
+<li><strong>Finocchiona</strong> (salame toscano con hinojo)</li>
+<li><strong>Cantucci con Vin Santo</strong> (galletas de almendra para mojar en vino dulce)</li>
+<li><strong>Chianti Classico</strong> (vino tinto de la región)</li>
+</ul>
+<hr />
+<h2 id="dia-9-lunes-14-sep-palazzi-y-jardines">Día 9 — Lunes 14 sep: Palazzi y Jardines</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>08:30</td>
+<td>Desayuno</td>
+</tr>
+<tr>
+<td>09:00</td>
+<td><strong>Palazzo Pitti</strong> y <strong>Jardines de Bóboli</strong> 🌿 — Museo, galerías y jardines renacentistas. Duración: 3h</td>
+</tr>
+<tr>
+<td>12:30</td>
+<td>Almuerzo en Oltrarno</td>
+</tr>
+<tr>
+<td>14:00</td>
+<td><strong>Piazzale Michelangelo</strong> — mirador con la panorámica más famosa de Florencia. Caminar subiendo desde Oltrarno (20 min) o tomar bus 13</td>
+</tr>
+<tr>
+<td>15:30</td>
+<td><strong>Iglesia de San Miniato al Monte</strong> — vista adicional y arquitectura románica</td>
+</tr>
+<tr>
+<td>17:00</td>
+<td><strong>Galería de la Academia</strong> — El David de Miguel Ángel 🗿 (reservar online, colas enormes sin reserva)</td>
+</tr>
+<tr>
+<td>19:00</td>
+<td>Aperitivo (Aperol Spritz) en <strong>Piazza della Repubblica</strong></td>
+</tr>
+<tr>
+<td>20:30</td>
+<td>Cena en trattoria</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dia-10-martes-15-sep-excursion-cinque-terre-o-siena">Día 10 — Martes 15 sep: Excursión — Cinque Terre o Siena</h2>
+<p><strong>Opción A: Cinque Terre</strong> (costa, más activo)</p>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>Desayuno y salida temprana</td>
+</tr>
+<tr>
+<td>07:30</td>
+<td>Tren desde Florencia SMN → La Spezia Centrale (Trenitalia, 1h40)</td>
+</tr>
+<tr>
+<td>09:10</td>
+<td>Desde La Spezia, tomar el tren local entre los 5 pueblos: <strong>Riomaggiore, Manarola, Corniglia, Vernazza, Monterosso</strong></td>
+</tr>
+<tr>
+<td>09:30 – 17:00</td>
+<td>Senderismo entre pueblos (sendero Az: verificar que esté abierto), baño en el mar, almuerzo en Vernazza</td>
+</tr>
+<tr>
+<td>17:30</td>
+<td>Regreso a La Spezia en tren local</td>
+</tr>
+<tr>
+<td>18:00</td>
+<td>Tren La Spezia → Florencia</td>
+</tr>
+<tr>
+<td>19:40</td>
+<td>Llegada a Florencia</td>
+</tr>
+<tr>
+<td>21:00</td>
+<td>Cena</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Opción B: Siena</strong> (más cultural, 1h30 en bus o tren)</p>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>09:00</td>
+<td>Bus SENA/FlixBus desde Florencia SITA Bus Terminal → Siena (1h20)</td>
+</tr>
+<tr>
+<td>10:30</td>
+<td>Piazza del Campo (plaza medieval, escenario del Palio)</td>
+</tr>
+<tr>
+<td>11:00</td>
+<td>Catedral de Siena (Duomo di Siena) — Librería Piccolomini y la cripta</td>
+</tr>
+<tr>
+<td>13:00</td>
+<td>Almuerzo (pici al ragù, pane sciocco, ricciarelli)</td>
+</tr>
+<tr>
+<td>14:30</td>
+<td>Museo Civico del Palacio Público — fresco del Buon Governo</td>
+</tr>
+<tr>
+<td>16:30</td>
+<td>Bus de regreso a Florencia</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dia-11-miercoles-16-sep-manana-libre-viaje-a-roma">Día 11 — Miércoles 16 sep: Mañana libre → Viaje a Roma</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:30</td>
+<td>Desayuno y check-out</td>
+</tr>
+<tr>
+<td>08:30</td>
+<td>Paseo final por el <strong>Mercato Centrale</strong> — productos locales, souvenirs gastronómicos</td>
+</tr>
+<tr>
+<td>09:20</td>
+<td><strong>Llegar a Florencia SMN</strong> (ver Tren 2 en sección de Transportes)</td>
+</tr>
+<tr>
+<td>10:05</td>
+<td>🚄 <strong>Salida Frecciarossa hacia Roma</strong></td>
+</tr>
+<tr>
+<td>11:42</td>
+<td>Llegada a Roma Termini</td>
+</tr>
+<tr>
+<td>12:15</td>
+<td>Check-in en el alojamiento</td>
+</tr>
+<tr>
+<td>14:00</td>
+<td>Primer paseo por Roma</td>
+</tr>
+<tr>
+<td>21:00</td>
+<td>Cena de bienvenida en Roma</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<hr />
+<h1 id="seccion-iv-italia-roma">🏛️ SECCIÓN IV — ITALIA: ROMA</h1>
+<p><strong>16 – 20 de septiembre de 2026 | 4 días</strong></p>
+<hr />
+<h2 id="dia-12-miercoles-16-sep-tarde-primera-tarde-en-roma">Día 12 — Miércoles 16 sep (tarde): Primera tarde en Roma</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>15:00</td>
+<td><strong>Piazza Navona</strong> — fuente de Bernini, artistas, cafés</td>
+</tr>
+<tr>
+<td>16:30</td>
+<td><strong>Panteón de Agripa</strong> 🏛️ — entrada gratuita hasta cierto horario (verificar), arquitectura asombrosa</td>
+</tr>
+<tr>
+<td>18:00</td>
+<td><strong>Fontana di Trevi</strong> 🪙 — lanzar la moneda (mejor en horario nocturno para menos turistas)</td>
+</tr>
+<tr>
+<td>19:30</td>
+<td>Aperitivo en la zona</td>
+</tr>
+<tr>
+<td>21:00</td>
+<td>Cena en el barrio de <strong>Trastevere</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dia-13-jueves-17-sep-el-vaticano-y-castel-santangelo">Día 13 — Jueves 17 sep: El Vaticano y Castel Sant'Angelo</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>Desayuno muy temprano</td>
+</tr>
+<tr>
+<td>07:30</td>
+<td><strong>Museos Vaticanos + Capilla Sixtina</strong> 🎨 — <strong>Reservar con antelación.</strong> Primera entrada a las 08:00. Capilla Sixtina (Miguel Ángel) y Galerías de los Mapas. Duración mínima: 3 – 4h</td>
+</tr>
+<tr>
+<td>12:00</td>
+<td><strong>Basílica de San Pedro</strong> y la Plaza (entrada gratuita a la basílica). Subir a la cúpula (€8, ~551 escalones o ascensor hasta la mitad)</td>
+</tr>
+<tr>
+<td>14:00</td>
+<td>Almuerzo en la zona del Vaticano o Prati</td>
+</tr>
+<tr>
+<td>16:00</td>
+<td><strong>Castel Sant'Angelo</strong> — fortaleza medieval con vistas al Tíber</td>
+</tr>
+<tr>
+<td>18:00</td>
+<td>Paseo por el <strong>Puente Sant'Angelo</strong> (ángeles de Bernini)</td>
+</tr>
+<tr>
+<td>20:30</td>
+<td>Cena en <strong>Prati</strong> (barrio junto al Vaticano)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="comida-para-probar-en-roma">🍽️ Comida para probar en Roma</h3>
+<ul>
+<li><strong>Cacio e pepe</strong> (pasta con queso pecorino y pimienta negra, plato romano por excelencia)</li>
+<li><strong>Carbonara</strong> auténtica (sin nata: solo huevo, guanciale, pecorino, pimienta)</li>
+<li><strong>Amatriciana</strong> (tomate, guanciale, pecorino)</li>
+<li><strong>Supplì</strong> (bolitas de arroz fritas con mozzarella derretida — street food romano)</li>
+<li><strong>Pizza al taglio</strong> (pizza por porción al peso)</li>
+<li><strong>Coda alla vaccinara</strong> (rabo de toro estofado)</li>
+<li><strong>Artichoke alla Romana</strong> (alcachofas romanas, en temporada)</li>
+<li><strong>Maritozzo</strong> (bollo dulce con nata, desayuno romano)</li>
+<li><strong>Gelato</strong> — heladería artesanal (evitar las que tienen montañas de gelato colorido)</li>
+<li><strong>Espresso romano</strong> — siempre de pie en el bar</li>
+</ul>
+<hr />
+<h2 id="dia-14-viernes-18-sep-el-coliseo-y-el-foro-romano">Día 14 — Viernes 18 sep: El Coliseo y el Foro Romano</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>08:00</td>
+<td>Desayuno</td>
+</tr>
+<tr>
+<td>08:30</td>
+<td><strong>Coliseo</strong> 🏟️ — <strong>Reservar con mucha anticipación</strong> (entrada muy demandada). Tour con arena floor si está disponible. Duración: 1.5 – 2h</td>
+</tr>
+<tr>
+<td>10:30</td>
+<td><strong>Foro Romano</strong> y <strong>Palatino</strong> (entrada combinada con Coliseo) — Ruinas del corazón de la Roma antigua. Duración: 2h</td>
+</tr>
+<tr>
+<td>13:00</td>
+<td>Almuerzo en Testaccio (barrio popular, buenas trattorias)</td>
+</tr>
+<tr>
+<td>15:00</td>
+<td><strong>Baths of Caracalla</strong> (Terme di Caracalla) — termas romanas impresionantes, pocas colas</td>
+</tr>
+<tr>
+<td>17:00</td>
+<td>Paseo por el barrio de <strong>Testaccio</strong> y el <strong>Mercado de Testaccio</strong></td>
+</tr>
+<tr>
+<td>19:00</td>
+<td><strong>Aventino Hill</strong> — Jardín de los Naranjos (vista del Tíber y el Vaticano) + el ojo de la cerradura con la cúpula de San Pedro al fondo</td>
+</tr>
+<tr>
+<td>20:30</td>
+<td>Cena en Trastevere</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dia-15-sabado-19-sep-museos-y-barrios-romanos">Día 15 — Sábado 19 sep: Museos y barrios romanos</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>09:00</td>
+<td><strong>Galleria Borghese</strong> 🎭 — Esculturas de Bernini (Apolo y Dafne, David, El rapto de Proserpina). <strong>Reserva obligatoria</strong>, grupos de máx. 360 personas cada 2h</td>
+</tr>
+<tr>
+<td>11:30</td>
+<td>Paseo por la <strong>Villa Borghese</strong> (jardines)</td>
+</tr>
+<tr>
+<td>13:00</td>
+<td>Almuerzo en Spagna o Tridente</td>
+</tr>
+<tr>
+<td>14:30</td>
+<td><strong>Escalinata de la Trinidad de los Montes</strong> (Piazza di Spagna / Scalinata di Trinità dei Monti)</td>
+</tr>
+<tr>
+<td>15:30</td>
+<td>Paseo por <strong>Via Condotti</strong> (tiendas de lujo) y <strong>Via del Corso</strong></td>
+</tr>
+<tr>
+<td>17:00</td>
+<td><strong>Campo de' Fiori</strong> — plaza animada con bares y terraza</td>
+</tr>
+<tr>
+<td>19:00</td>
+<td>Aperol Spritz o Negroni en terraza</td>
+</tr>
+<tr>
+<td>20:30</td>
+<td><strong>Última cena en Roma</strong> — trattoria con menú degustación</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dia-16-domingo-20-sep-manana-en-roma-vuelo-a-lisboa">Día 16 — Domingo 20 sep: Mañana en Roma → Vuelo a Lisboa</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>Desayuno y check-out</td>
+</tr>
+<tr>
+<td>07:30</td>
+<td>Últimas fotos en la Fontana di Trevi</td>
+</tr>
+<tr>
+<td>08:30</td>
+<td>Tomar el <strong>Leonardo Express</strong> desde Roma Termini → Fiumicino FCO (€14, 32 min)</td>
+</tr>
+<tr>
+<td>09:17</td>
+<td>Llegar a FCO</td>
+</tr>
+<tr>
+<td>(ver detalles vuelo 2)</td>
+<td></td>
+</tr>
+<tr>
+<td>11:15</td>
+<td>✈️ <strong>Vuelo Roma → Lisboa</strong></td>
+</tr>
+<tr>
+<td>13:50</td>
+<td>Llegada a Lisboa</td>
+</tr>
+<tr>
+<td>14:30</td>
+<td>Metro/bus desde aeropuerto al centro (Linha Vermelha Metro, ~25 min, €1.65)</td>
+</tr>
+<tr>
+<td>15:30</td>
+<td>Check-in en Lisboa</td>
+</tr>
+<tr>
+<td>17:00</td>
+<td>Primer paseo por <strong>Baixa</strong> y la <strong>Praça do Comércio</strong></td>
+</tr>
+<tr>
+<td>21:00</td>
+<td>Cena en Lisboa</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<hr />
+<h1 id="seccion-v-portugal-lisboa">🇵🇹 SECCIÓN V — PORTUGAL: LISBOA</h1>
+<p><strong>20 – 23 de septiembre de 2026 | 3 días</strong></p>
+<hr />
+<h2 id="dia-17-lunes-21-sep-alfama-y-el-fado">Día 17 — Lunes 21 sep: Alfama y el Fado</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>08:00</td>
+<td>Desayuno: pastel de nata + café com leite en <strong>Pastéis de Belém</strong> (o una pastelería del barrio)</td>
+</tr>
+<tr>
+<td>09:00</td>
+<td><strong>Alfama</strong> — barrio más antiguo de Lisboa. Callejuelas, miradores (miradouros). Subir a pie o en tuk-tuk</td>
+</tr>
+<tr>
+<td>10:00</td>
+<td><strong>Castelo de São Jorge</strong> 🏰 — vistas panorámicas de Lisboa, el río Tejo y el Atlántico. Duración: 1.5h</td>
+</tr>
+<tr>
+<td>12:00</td>
+<td>Almuerzo en Alfama — taberna con bacalhau (bacalao)</td>
+</tr>
+<tr>
+<td>14:00</td>
+<td><strong>Sé de Lisboa</strong> (catedral)</td>
+</tr>
+<tr>
+<td>14:45</td>
+<td><strong>Miradouro das Portas do Sol</strong> y <strong>Miradouro de Santa Luzia</strong></td>
+</tr>
+<tr>
+<td>16:00</td>
+<td><strong>Eléctrico 28</strong> (tranvía histórico) — recorrido por el corazón de Lisboa</td>
+</tr>
+<tr>
+<td>17:30</td>
+<td><strong>Chiado</strong> y <strong>Bairro Alto</strong> — paseo por las calles empedradas</td>
+</tr>
+<tr>
+<td>18:30</td>
+<td><strong>Elevador de Santa Justa</strong> — ascensor neogótico (vistas, colas, llegar temprano)</td>
+</tr>
+<tr>
+<td>20:00</td>
+<td>Cena en Bairro Alto</td>
+</tr>
+<tr>
+<td>22:00</td>
+<td><strong>Espectáculo de Fado</strong> 🎵 — show en vivo en una casa de Fado en Alfama (reservar mesa con anticipación: Clube de Fado, Tasca do Chico, A Baiuca)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="comida-para-probar-en-lisboa">🍽️ Comida para probar en Lisboa</h3>
+<ul>
+<li><strong>Pastéis de nata</strong> (natilla en hojaldre, con canela y azúcar glasé)</li>
+<li><strong>Bacalhau à Brás</strong> (bacalao desmenuzado con huevo, cebollas, papas paja)</li>
+<li><strong>Bacalhau com natas</strong> (bacalao con nata gratinado)</li>
+<li><strong>Caldo verde</strong> (sopa de repollo gallego y chouriço)</li>
+<li><strong>Francesinha</strong> (sandwich de Oporto, mejor en Oporto)</li>
+<li><strong>Polvo à lagareiro</strong> (pulpo al oliva y ajo)</li>
+<li><strong>Sardinhas assadas</strong> (sardinas a la parrilla, aunque la temporada pico es junio)</li>
+<li><strong>Bifanas</strong> (sándwich de lomo de cerdo marinado)</li>
+<li><strong>Ginjinha</strong> (licor de guindas, tomar de pie en la pequeña tasca de la Praça do Rossio)</li>
+<li><strong>Vinho Verde</strong> (vino verde fresco, ligeramente efervescente)</li>
+<li><strong>Sagres o Super Bock</strong> (cervezas portuguesas)</li>
+</ul>
+<hr />
+<h2 id="dia-18-martes-22-sep-belem-y-sintra">Día 18 — Martes 22 sep: Belém y Sintra</h2>
+<p><strong>Mañana — Belém:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>08:30</td>
+<td>Tomar el tram 15E o bus 727 desde Praça do Comércio → Belém (~25 min)</td>
+</tr>
+<tr>
+<td>09:00</td>
+<td><strong>Torre de Belém</strong> 🗼 — icono manuelino junto al Tejo (abrir a las 10h, llegar antes)</td>
+</tr>
+<tr>
+<td>10:30</td>
+<td><strong>Mosteiro dos Jerónimos</strong> 🏛️ — obra maestra del estilo manuelino. Descansa aquí Vasco da Gama</td>
+</tr>
+<tr>
+<td>12:30</td>
+<td>Almuerzo en Belém + <strong>Pastéis de Belém</strong> (la original, fundada en 1837)</td>
+</tr>
+<tr>
+<td>14:00</td>
+<td>Padrão dos Descobrimentos (Monumento a los Descubrimientos) y Puente 25 de Abril</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tarde opcional — Sintra (excursión):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>15:00</td>
+<td>Tren desde <strong>Lisboa Rossio</strong> → Sintra (~40 min, €2.30)</td>
+</tr>
+<tr>
+<td>16:00</td>
+<td>Pasear por Sintra: <strong>Palácio Nacional de Sintra</strong> (en el centro)</td>
+</tr>
+<tr>
+<td>17:00</td>
+<td><strong>Quinta da Regaleira</strong> — palacio y jardines con la escalera iniciática (poço iniciático). Reservar.</td>
+</tr>
+<tr>
+<td>19:30</td>
+<td>Regreso a Lisboa en tren</td>
+</tr>
+<tr>
+<td>21:00</td>
+<td>Cena de despedida en Lisboa</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dia-19-miercoles-23-sep-manana-libre-viaje-a-oporto">Día 19 — Miércoles 23 sep: Mañana libre → Viaje a Oporto</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:30</td>
+<td>Desayuno y check-out</td>
+</tr>
+<tr>
+<td>08:00</td>
+<td>Paseo matutino por <strong>Praça do Rossio</strong></td>
+</tr>
+<tr>
+<td>08:20</td>
+<td><strong>Llegar a Estação do Oriente</strong> (ver Tren 3 en sección de Transportes)</td>
+</tr>
+<tr>
+<td>09:05</td>
+<td>🚄 <strong>Salida Alfa Pendular hacia Oporto</strong></td>
+</tr>
+<tr>
+<td>11:57</td>
+<td>Llegada a Oporto Campanhã</td>
+</tr>
+<tr>
+<td>12:30</td>
+<td>Check-in en Oporto</td>
+</tr>
+<tr>
+<td>14:00</td>
+<td>Primer paseo por la Ribeira</td>
+</tr>
+<tr>
+<td>21:00</td>
+<td>Cena en Oporto</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<hr />
+<h1 id="seccion-vi-portugal-oporto">🍷 SECCIÓN VI — PORTUGAL: OPORTO</h1>
+<p><strong>23 – 25 de septiembre de 2026 | 2 días</strong></p>
+<hr />
+<h2 id="dia-20-miercoles-23-sep-tarde-primera-tarde-en-oporto">Día 20 — Miércoles 23 sep (tarde): Primera tarde en Oporto</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>15:00</td>
+<td><strong>Ribeira</strong> — el barrio ribereño, Patrimonio UNESCO 🌉</td>
+</tr>
+<tr>
+<td>16:00</td>
+<td><strong>Puente Dom Luís I</strong> — cruzarlo a pie por el nivel superior (tranvía en el nivel inferior)</td>
+</tr>
+<tr>
+<td>17:00</td>
+<td>Cruzar a <strong>Vila Nova de Gaia</strong> — bodegas de Vinho do Porto. <strong>Tour y cata en bodegas</strong> (Graham's, Taylor's, Sandeman). Reservar con anticipación.</td>
+</tr>
+<tr>
+<td>19:30</td>
+<td>Regreso al centro</td>
+</tr>
+<tr>
+<td>20:30</td>
+<td>Cena en la Ribeira</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dia-21-jueves-24-sep-oporto-completo">Día 21 — Jueves 24 sep: Oporto completo</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>08:30</td>
+<td>Desayuno: tosta mista + galão (café con leche largo)</td>
+</tr>
+<tr>
+<td>09:00</td>
+<td><strong>Livraria Lello</strong> 📚 — una de las librerías más bellas del mundo (posible inspiración de Harry Potter). Comprar ticket online (€8, descontable en compra). Ir temprano para evitar colas.</td>
+</tr>
+<tr>
+<td>10:00</td>
+<td><strong>Torre dos Clérigos</strong> — subir para la mejor vista de Oporto</td>
+</tr>
+<tr>
+<td>11:00</td>
+<td><strong>Igreja de São Francisco</strong> — interior barroco dorado extraordinario</td>
+</tr>
+<tr>
+<td>12:00</td>
+<td>Paseo por la <strong>Rua das Flores</strong></td>
+</tr>
+<tr>
+<td>13:00</td>
+<td>Almuerzo: <strong>Francesinha</strong> 🥪 — el sándwich típico de Oporto (pan, carnes, salchicha, queso derretido, salsa de tomate especiada). Ir a Café Santiago o Zenith</td>
+</tr>
+<tr>
+<td>15:00</td>
+<td><strong>Estação de São Bento</strong> — mosaicos de azulejos del siglo XX que narran la historia de Portugal</td>
+</tr>
+<tr>
+<td>16:00</td>
+<td><strong>Mercado do Bolhão</strong> — mercado cubierto renovado, productos locales</td>
+</tr>
+<tr>
+<td>17:30</td>
+<td>Paseo por <strong>Foz do Douro</strong> (donde el río Duero desemboca en el Atlántico)</td>
+</tr>
+<tr>
+<td>19:00</td>
+<td>Atardecer en el <strong>Océano Atlántico</strong> 🌅</td>
+</tr>
+<tr>
+<td>20:30</td>
+<td><strong>Cena de despedida</strong> en Oporto — mariscos, bacalao o carne</td>
+</tr>
+<tr>
+<td>22:00</td>
+<td>Última Ginjinha o vaso de Vinho do Porto en un bar de la Ribeira</td>
+</tr>
+</tbody>
+</table>
+<h3 id="comida-adicional-para-probar-en-oporto">🍽️ Comida adicional para probar en Oporto</h3>
+<ul>
+<li><strong>Francesinha</strong> (sándwich emblema de Oporto)</li>
+<li><strong>Tripas à moda do Porto</strong> (los portuenses se llaman "tripeiros" — callos con alubias blancas)</li>
+<li><strong>Vinho do Porto</strong> — Tawny, Ruby, White Port (cata obligada en las bodegas de Gaia)</li>
+<li><strong>Arroz de pato</strong> (arroz al horno con pato y chouriço)</li>
+</ul>
+<hr />
+<h2 id="dia-22-viernes-25-sep-manana-regreso-a-bogota">Día 22 — Viernes 25 sep: Mañana → Regreso a Bogotá</h2>
+<table>
+<thead>
+<tr>
+<th>Hora</th>
+<th>Actividad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>05:45</td>
+<td>Despertar y check-out</td>
+</tr>
+<tr>
+<td>06:00</td>
+<td>Llegar al <strong>Aeropuerto Francisco Sá Carneiro (OPO)</strong> (ver Vuelo 3)</td>
+</tr>
+<tr>
+<td>07:50</td>
+<td>✈️ <strong>Salida de Oporto</strong></td>
+</tr>
+<tr>
+<td>(escalas)</td>
+<td>LIS o MAD → BOG</td>
+</tr>
+<tr>
+<td>~17:30</td>
+<td>🏠 <strong>Llegada a Bogotá</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<hr />
+<h1 id="seccion-vii-presupuesto-estimado">💰 SECCIÓN VII — PRESUPUESTO ESTIMADO</h1>
+<blockquote>
+<p>Precios aproximados por persona en temporada alta (septiembre). Tipo de cambio referencial: 1 EUR ≈ 4,500 COP / 1.10 USD.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Categoría</th>
+<th>Estimado (por persona)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Vuelos</strong> (BOG↔Europa + vuelos internos)</td>
+<td>€700 – €1,200</td>
+</tr>
+<tr>
+<td><strong>Alojamiento</strong> (21 noches, 3★ a 4★)</td>
+<td>€800 – €1,400</td>
+</tr>
+<tr>
+<td><strong>Trenes</strong> (París→Florencia, Florencia→Roma, Lisboa→Oporto)</td>
+<td>€100 – €200</td>
+</tr>
+<tr>
+<td><strong>Comidas</strong> (~€40/día × 21 días)</td>
+<td>€840</td>
+</tr>
+<tr>
+<td><strong>Museos y actividades</strong></td>
+<td>€200 – €350</td>
+</tr>
+<tr>
+<td><strong>Transporte local</strong> (metro, bus, taxi)</td>
+<td>€150 – €250</td>
+</tr>
+<tr>
+<td><strong>Souvenirs y compras</strong></td>
+<td>€200 – €500</td>
+</tr>
+<tr>
+<td><strong>Seguro de viaje</strong></td>
+<td>€80 – €150</td>
+</tr>
+<tr>
+<td><strong>TOTAL ESTIMADO</strong></td>
+<td><strong>€3,070 – €4,890</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<hr />
+<h1 id="seccion-viii-consejos-practicos">📦 SECCIÓN VIII — CONSEJOS PRÁCTICOS</h1>
+<h2 id="documentacion">Documentación</h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Pasaporte colombiano vigente (mínimo 6 meses después del regreso)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Visa Schengen 🇪🇺 (aplica para Colombia — tramitar con 3 meses de anticipación en el consulado de Francia o Italia)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Portugal y Francia son Schengen — la misma visa cubre los 3 países</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Seguro de viaje <strong>obligatorio</strong> para la visa Schengen (cobertura mínima €30,000)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Comprobantes de hospedaje para todos los destinos</li>
+</ul>
+<h2 id="dinero">Dinero</h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Tarjeta de débito internacional</strong> sin comisiones (Nubank, Wise) — la más útil en Europa</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Llevar €200 – €300 en efectivo para imprevistos</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Avisar al banco colombiano del viaje para no bloquear la tarjeta</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> En Italia: el efectivo sigue siendo común en pequeñas trattorias</li>
+</ul>
+<h2 id="comunicacion">Comunicación</h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> SIM card europea (eSIM Airalo, Holafly o similar) — cobertura en los 3 países</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> WhatsApp y Google Maps descargados offline antes de salir</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Apps: SNCF Connect (Francia), Trenitalia (Italia), CP (Portugal), Citymapper, Google Translate</li>
+</ul>
+<h2 id="clima-en-septiembre">Clima en septiembre</h2>
+<table>
+<thead>
+<tr>
+<th>Destino</th>
+<th>Temperatura</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>París</td>
+<td>14°C – 22°C</td>
+<td>Llevar chaqueta ligera, posible lluvia</td>
+</tr>
+<tr>
+<td>Florencia</td>
+<td>18°C – 28°C</td>
+<td>Cálido y seco, ideal para turismo</td>
+</tr>
+<tr>
+<td>Roma</td>
+<td>20°C – 30°C</td>
+<td>Caluroso aún, llevar ropa fresca</td>
+</tr>
+<tr>
+<td>Lisboa</td>
+<td>18°C – 27°C</td>
+<td>Excelente, poco turismo vs verano</td>
+</tr>
+<tr>
+<td>Oporto</td>
+<td>16°C – 24°C</td>
+<td>Perfecto, puede refrescar por la noche</td>
+</tr>
+</tbody>
+</table>
+<h2 id="ropa-sugerida">Ropa sugerida</h2>
+<ul>
+<li>Zapatos cómodos para caminar (se camina MUCHO — 15,000+ pasos/día)</li>
+<li>Ropa ligera + capa extra para la noche</li>
+<li>Chaqueta impermeable delgada</li>
+<li>Ropa adecuada para entrar a iglesias (hombros y rodillas cubiertos)</li>
+<li>Bolso antirobos o riñonera</li>
+</ul>
+<h2 id="reservas-prioritarias-hacerlas-con-anticipacion">Reservas prioritarias (hacerlas con anticipación)</h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Vuelos internacionales (6 meses antes)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Visa Schengen (3 meses antes)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Musée du Louvre — tickets con hora</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Galería de los Uffizi — tickets con hora</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Museos Vaticanos + Capilla Sixtina — tickets con hora</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Galleria Borghese — reserva obligatoria</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Coliseo Roma — tickets con acceso al piso del arena si disponible</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Cúpula del Duomo de Florencia — tickets con hora</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Casa de Fado en Lisboa — reservar mesa</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Bodegas en Vila Nova de Gaia — tour y cata</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Livraria Lello Oporto — ticket online</li>
+</ul>
+<hr />
+<hr />
+<h1 id="checklist-general-pre-viaje">✅ CHECKLIST GENERAL PRE-VIAJE</h1>
+<h2 id="3-meses-antes-junio-2026">3 meses antes (junio 2026)</h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Solicitar visa Schengen en el consulado</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Comprar seguros de viaje</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reservar todos los alojamientos</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Comprar vuelos internacionales</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Comprar tren París → Florencia (TGV)</li>
+</ul>
+<h2 id="2-meses-antes-julio-2026">2 meses antes (julio 2026)</h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reservar Galería de los Uffizi</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reservar Museos Vaticanos + Capilla Sixtina</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reservar Galleria Borghese</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reservar Coliseo de Roma</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reservar vuelo Roma → Lisboa</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Comprar tren Florencia → Roma (Frecciarossa)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Comprar tren Lisboa → Oporto</li>
+</ul>
+<h2 id="1-mes-antes-agosto-2026">1 mes antes (agosto 2026)</h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reservar Musée du Louvre con hora</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reservar cúpula del Duomo (Florencia)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reservar casa de Fado en Lisboa</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reservar bodegas de Vila Nova de Gaia</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reservar Livraria Lello</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Comprar SIM card / eSIM europea</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Descargar mapas offline en Google Maps</li>
+</ul>
+<h2 id="1-semana-antes">1 semana antes</h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check-in online de todos los vuelos</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Confirmar todas las reservas</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Cargar powerbank</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Notificar al banco del viaje</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Imprimir / guardar en el teléfono todos los tickets y confirmaciones</li>
+</ul>
+<hr />
+<p><em>Itinerario generado el 25 de abril de 2026 — Ajustar horarios y precios según disponibilidad real al momento de reservar.</em></p>
+  </article>
+</div>
+
+<footer>
+  ✈️ Jonathan &amp; Alejandra · Septiembre 2026 · Francia · Italia · Portugal
+</footer>
+
+</body>
+</html>
