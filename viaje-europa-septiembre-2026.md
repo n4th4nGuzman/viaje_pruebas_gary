@@ -69,6 +69,8 @@ BOG ──[vuelo 13h]──► CDG (París)
 ## Vuelo 1 — Bogotá (BOG) → París (CDG)
 **Fecha:** Sábado 5 de septiembre de 2026
 
+📄 **Pasaje:** [Ver / Descargar PDF del pasaje](tickets/pasaje.pdf)
+
 | Campo | Detalle |
 |-------|---------|
 | **Aerolínea sugerida** | Avianca + Air France (vía Madrid) / Iberia (vía MAD) |
